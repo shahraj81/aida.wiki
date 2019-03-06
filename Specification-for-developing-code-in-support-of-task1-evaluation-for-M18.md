@@ -2,18 +2,17 @@
 
 This document describes the implementation details and decisions made for strictly with respect to task1 evaluation.
 
-# Queries and query application
-
 There are two types of queries used for evaluation task1:
 
 1. Class queries
 2. Graph queries
 
-This section provides:
+The details for both the above query types can be found in their own sub-sections below. These query specific sub-sections provide:
 
-  - a brief description of the query types
-  - an example queries and their output when applied to an example KB,
-  - implementation details of query application.
+  - a brief description of the query type,
+  - an example query and its output when applied to an example KB,
+  - implementation details of query application,
+  - pooling strategy
 
 ## Class queries
 
