@@ -17,9 +17,12 @@ This section provides:
 
 ## Class queries
 
-### Brief description
+A class query ask for all mentions of a certain type. Following are some of the important pieces of information that should be kept in mind when writing SPARQL queries, resolve-queries, pooler and scorer:
 
-A class query ask for all mentions of a certain type. 
+* SPARQL queries will use a custom function to match the type in the query with all finer-grained subtypes of that type.
+* Use IOU (intersection-over-union) when aggregating confidence. Details: TBD 
+
+
 
 ### Example # 1
 TBD
