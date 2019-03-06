@@ -25,7 +25,7 @@ Broadly speaking, a class query ask for all mentions of a certain type.
 
 #### SPARQL query
 
-~~~
+`
 # Query: AIDA_CL_2019_1
 # Query description: Find all mentions of type PER.MilitaryPersonnel.MilitaryOfficer
 SELECT ?doceid ?sid ?kfid ?so ?eo ?ulx ?uly ?lrx ?lry ?st ?et ?cv
@@ -59,7 +59,7 @@ WHERE {
 				   ?justification aida:startTimestamp         ?st .
 				   ?justification aida:endTimestamp           ?et }
 }
-~~~
+`
 
 #### KB
 
